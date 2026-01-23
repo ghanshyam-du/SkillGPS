@@ -42,29 +42,34 @@ export async function signUp(params: SignUpParams) {
     };
   }
 }
+
 export async function signIn(params: SignInParams) {
-  const { idToken } = params;
+  const { email, idToken } = params;
 
   try {
-    // ✅ Verify Firebase Auth token
-    const decodedToken = await auth.verifyIdToken(idToken);
+    const userRecord = await auth.getUserByEmail(email);
 
-    // ✅ Create session cookie
+    if (!userRecord) {
+      return {
+        success: false,
+        message: "User does not exist. Please sign up first.",
+      };
+    }
+
     await setSessionCookie(idToken);
 
     return {
       success: true,
       message: "User signed in successfully.",
     };
-  } catch (error) {
+  } catch (error: any) {
     console.error("Error signing in", error);
     return {
       success: false,
-      message: "Invalid credentials or session expired.",
+      message: "Failed to sign in. Please check your credentials and try again.",
     };
   }
 }
-
 
 const ONE_WEEK = 60 * 60 * 24 * 7;
 
@@ -115,4 +120,3 @@ export async function setSessionCookie(idToken: string) {
     const user = await getCurrentUser();
     return !!user;
   }
-
