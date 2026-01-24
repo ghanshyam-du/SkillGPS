@@ -62,7 +62,7 @@ SkillGPS acts like a **GPS for your career**:
 
 Experience SkillGPS in action 👇  
 
-SkillGPS Demo Video -> https://mumbai.stream-io-cdn.com/1408799/video/recordings/default_k9pfL5P-Iw_UFYH1T-L98/rec_default_k9pfL5P-Iw_UFYH1T-L98_1080p_1769216523960.mp4?Expires=1770426160&Signature=k5Y6EkccjcW4EWNa-P~mUysl5VdxrznAwmWO7lRXHKnHbdhIE8oCRW2s2K4c82-rA9bCXvgKORfj-kgFoiylbPxxVqOD9SQQ7keyQbr3EO5H7EH82bN-3ffK5F07oVv~u2zHQdJdzKRcATBvcjDEJzwSLCtOmmCQtZmDHd35Kl6U971LxKsj5Tm2qwoIHPQqEjTqLZIynWh~S5sSLhpM5PTscB2KWDdqgbvDZB3gvObI67ptJVxu~1Yz-OhaU51MspBQl6f53iuPWWHc5K~E2K43XH59ehIIv6YZKQYOdbIUEiiDAspfJ4SPnCjKsKk2Ttw4QeTn14B34IHChzIxGA__&Key-Pair-Id=APKAIHG36VEWPDULE23Q
+SkillGPS Demo Video -> [https://mumbai.stream-io-cdn.com/1408799/video/recordings/default_k9pfL5P-Iw_UFYH1T-L98/rec_default_k9pfL5P-Iw_UFYH1T-L98_1080p_1769216523960.mp4?Expires=1770426160&Signature=k5Y6EkccjcW4EWNa-P~mUysl5VdxrznAwmWO7lRXHKnHbdhIE8oCRW2s2K4c82-rA9bCXvgKORfj-kgFoiylbPxxVqOD9SQQ7keyQbr3EO5H7EH82bN-3ffK5F07oVv~u2zHQdJdzKRcATBvcjDEJzwSLCtOmmCQtZmDHd35Kl6U971LxKsj5Tm2qwoIHPQqEjTqLZIynWh~S5sSLhpM5PTscB2KWDdqgbvDZB3gvObI67ptJVxu~1Yz-OhaU51MspBQl6f53iuPWWHc5K~E2K43XH59ehIIv6YZKQYOdbIUEiiDAspfJ4SPnCjKsKk2Ttw4QeTn14B34IHChzIxGA__&Key-Pair-Id=APKAIHG36VEWPDULE23Q](https://shorturl.at/n5xFI)
 
 
 * 📆 **Daily Skill Progression**
