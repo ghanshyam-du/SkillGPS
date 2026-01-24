@@ -1,7 +1,7 @@
 
 # 🚀 SkillGPS
 
-**Your Career Navigation System – Powered by AI**
+**Career Navigation System – Powered by AI**
 
 SkillGPS is a **student-centric career navigation platform** designed to help learners **prepare smarter, track skill progress, and discover real job opportunities in real time**.
 It bridges the critical gap between **student preparation** and **actual job market demands** using **AI-driven guidance, assessments, and live job insights**.
