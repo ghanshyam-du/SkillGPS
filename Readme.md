@@ -58,6 +58,13 @@ SkillGPS acts like a **GPS for your career**:
 * 🤖 **Personalized AI Agents**
   Students can create AI agents for any subject or skill
 
+  ## 🎥 Live Demo
+
+Experience SkillGPS in action 👇  
+
+[![SkillGPS Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-SkillGPS-blue?style=for-the-badge)](https://mumbai.stream-io-cdn.com/1408799/video/recordings/default_k9pfL5P-Iw_UFYH1T-L98/rec_default_k9pfL5P-Iw_UFYH1T-L98_1080p_1769216523960.mp4)
+
+
 * 📆 **Daily Skill Progression**
   AI guides daily learning tasks, revision, and assessments
 
