@@ -6,8 +6,8 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { Header } from "@/components/header";
 import { JobCard } from "@/components/job-card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";  // ✅ Fixed
+import { Input } from "@/components/ui/input";    // ✅ Fixed
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Search, Loader2, ArrowLeft, Briefcase, MapPin, Globe, Filter } from "lucide-react";
 import {
@@ -21,7 +21,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
 import Link from "next/link";
 import useSWR from "swr";
-import Loading from "./loading"; // Import Loading component
+import Loading from "./loading";
 
 interface Job {
   id: string;
@@ -382,4 +382,10 @@ function JobsPageContent() {
   );
 }
 
-export default JobsPageContent; // Rename JobsPage to JobsPageContent
+export default function JobsPage() {
+  return (
+    <Suspense fallback={<Loading />}>
+      <JobsPageContent />
+    </Suspense>
+  );
+}
