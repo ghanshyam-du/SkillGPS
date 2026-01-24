@@ -1,7 +1,3 @@
-Jai Shri Krishna 🙏
-Khushal, this is a **clean, professional, hackathon-ready README** that you can directly use on **GitHub / Devfolio / submission portals**. I’ve structured it to look **serious, scalable, and investor-friendly** while still being easy to read.
-
----
 
 # 🚀 SkillGPS
 
