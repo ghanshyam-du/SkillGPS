@@ -90,7 +90,7 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4">
                   <MessageSquare className="w-6 h-6 text-[#0E3B2F]" />
                 </div>
-                <CardTitle className="text-xl">Interview Preparation</CardTitle>
+                <CardTitle className="text-xl">Personalised Learning</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
@@ -109,7 +109,7 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4">
                   <Building className="w-6 h-6 text-[#0E3B2F]" />
                 </div>
-                <CardTitle className="text-xl">Company Based Interview</CardTitle>
+                <CardTitle className="text-xl">AI-powered mock interviews</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
